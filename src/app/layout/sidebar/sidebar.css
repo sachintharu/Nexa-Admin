@@ -6,13 +6,11 @@
     align-items: center;
     justify-content: start;
     width: 20%;
-
 }
 
 .logo {
     margin-top: 30px;
     color: #FFFFFF;
-
 }
 
 .logo span {
@@ -20,10 +18,12 @@
 }
 
 .nav {
+    display: flex;
+    justify-content: center;
     margin-top: 30px;
     padding: 10px;
     gap: 15px;
-
+    width: 100%;
 }
 
 .nav a {
@@ -31,8 +31,29 @@
     text-decoration: none;
 }
 
+.nav-item {
+    width: 50%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+
+    color: #adb5bd;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.nav-item:hover {
+    background-color: #343a40;
+    color: white;
+}
+
+
+ul i {
+    cursor: pointer;
+}
+
 .logout {
     border-top: 1px solid #3A4963;
     margin-top: 20px;
-   
 }
